@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Design Club workshops, competitions, and socials.">
+  <title>Events | Web Design Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip link (Part 1: F3) -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header and navigation: the SAME on every page (Part 1: F1, F2; Part 2: J1; Part 3: P2, P3) -->
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="index.html" class="logo">Web Design Club</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">&#9776; Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="has-sub">
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More &#9662;</button>
+          <ul class="submenu" id="more-menu">
+            <li><a href="index.html#officers">Officers</a></li>
+            <li><a href="join.html#faq">FAQ</a></li>
+            <li><a href="join.html#contact">Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Breadcrumbs (Part 3: P1) -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li><span aria-current="page">Events</span></li>
+    </ol>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <h1>Events</h1>
+    <!-- "On this page" jump links (Part 2: J2) -->
+    <nav class="jump-nav" aria-label="On this page">
+      <p>On this page:</p>
+      <ul>
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#competitions">Competitions</a></li>
+        <li><a href="#socials">Socials</a></li>
+      </ul>
+    </nav>
+
+    <section id="workshops">
+      <h2>Workshops</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Flexbox in an Hour</h3>
+          <p class="when">Thursday, Jan. 14</p>
+          <p>Lay out a nav bar, a card row, and a footer with Flexbox.</p>
+        </article>
+        <article class="card">
+          <h3>Grid Gallery</h3>
+          <p class="when">Thursday, Jan. 21</p>
+          <p>Build a photo gallery that changes columns on every screen size.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible Forms</h3>
+          <p class="when">Thursday, Jan. 28</p>
+          <p>Labels, focus styles, and error messages that everyone can use.</p>
+        </article>
+        <article class="card">
+          <h3>Git Without Fear</h3>
+          <p class="when">Thursday, Feb. 4</p>
+          <p>Commit, push, pull, and fix the most common mistakes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="competitions">
+      <h2>Competitions</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>CSS Art Challenge</h3>
+          <p class="when">All of February</p>
+          <p>Draw a picture using only HTML and CSS. Voting is at the last meeting.</p>
+        </article>
+        <article class="card">
+          <h3>Spring Hackathon</h3>
+          <p class="when">Saturday, March 14</p>
+          <p>One day, teams of two to four. Build something for your school.</p>
+        </article>
+        <article class="card">
+          <h3>Speed Layout</h3>
+          <p class="when">Thursday, April 2</p>
+          <p>Rebuild a page layout from a screenshot. Fastest working layout wins.</p>
+        </article>
+        <article class="card">
+          <h3>Portfolio Showcase</h3>
+          <p class="when">Thursday, May 7</p>
+          <p>Show your best page to families, teachers, and local designers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="socials">
+      <h2>Socials</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Pizza and Pixels</h3>
+          <p class="when">Friday, Jan. 22</p>
+          <p>Snacks, music, and a relaxed build night. Bring a project or start one.</p>
+        </article>
+        <article class="card">
+          <h3>Game Night</h3>
+          <p class="when">Friday, Feb. 19</p>
+          <p>Play the browser games members built, then vote for your favorite.</p>
+        </article>
+        <article class="card">
+          <h3>End-of-Year Party</h3>
+          <p class="when">Friday, May 22</p>
+          <p>Celebrate the year, hand out awards, and pick next year's officers.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer navigation (Part 3: P4) -->
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <div class="footer-col">
+        <h2>Club</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Get involved</h2>
+        <ul>
+          <li><a href="events.html#workshops">Workshops</a></li>
+          <li><a href="events.html#competitions">Competitions</a></li>
+          <li><a href="join.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Find us</h2>
+        <ul>
+          <li><a href="join.html#contact">Contact the officers</a></li>
+          <li><a href="index.html#officers">Meet the officers</a></li>
+          <li><a href="events.html#socials">Club socials</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="footer-note">Web Design Club meets every Thursday after school in Room 214.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

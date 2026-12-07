@@ -1,0 +1,364 @@
+/* ==========================================================
+   Club Site: style.css (shared by all three pages)
+   Block 5: Navigation.
+   Follow the slides. Write each rule under its task comment.
+   ========================================================== */
+
+/* ---------- Provided styles: do not change these ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, Arial, sans-serif;
+  color: #1F3864;
+  background-color: #F4F7FD;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: Cambria, Georgia, serif;
+}
+
+main {
+  display: block;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 16px 32px;
+}
+
+main:focus {
+  outline: none;   /* main only gets focus from the skip link */
+}
+
+/* --- Header and phone menu (you built this in the Spring Hackathon) --- */
+
+.site-header {
+  background-color: #1F3864;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.logo {
+  font-family: Cambria, Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.nav-toggle {
+  font: inherit;
+  font-weight: bold;
+  color: #1F3864;
+  background-color: #CADCFC;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.main-nav {
+  display: none;
+}
+
+.main-nav.open {
+  display: block;
+}
+
+.nav-list,
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a,
+.sub-toggle {
+  display: block;
+  padding: 12px 16px;
+  border-top: 1px solid #4A5F8C;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sub-toggle {
+  width: 100%;
+  font: inherit;
+  font-weight: bold;
+  text-align: left;
+  background: none;
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 0;
+  cursor: pointer;
+}
+
+.submenu {
+  display: none;   /* hidden until it's opened (you'll show it in P2) */
+  background-color: #1E2761;
+}
+
+.submenu a {
+  padding-left: 32px;
+}
+
+@media (min-width: 900px) {
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 16px;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+  }
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .main-nav a,
+  .sub-toggle {
+    width: auto;
+    border-top: 0;
+    border-radius: 6px;
+    padding: 8px 14px;
+  }
+
+  .submenu {
+    padding: 6px;
+    border-radius: 6px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* --- Skip link (looks only; you position it in F3) --- */
+
+.skip-link {
+  background-color: #FCDB8F;
+  color: #1F3864;
+  font-weight: bold;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* --- Breadcrumbs (looks only; you lay them out in P1) --- */
+
+.breadcrumbs {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 16px 0;
+}
+
+.breadcrumbs a {
+  color: #1F3864;
+}
+
+.breadcrumbs [aria-current="page"] {
+  font-weight: bold;
+}
+
+/* --- "On this page" jump links --- */
+
+.jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.jump-nav p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.jump-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.jump-nav a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 2px solid #1F3864;
+  border-radius: 20px;
+  color: #1F3864;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* --- Page content --- */
+
+.tagline {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4A5F8C;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 2px solid #1F3864;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #1F3864;
+  color: #FFFFFF;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #1F3864;
+}
+
+.officer-grid,
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.officer,
+.card,
+.news-item,
+.faq-item {
+  background-color: #FFFFFF;
+  border: 2px solid #1F3864;
+  padding: 16px 20px;
+}
+
+.news-item,
+.faq-item {
+  margin-bottom: 16px;
+}
+
+.officer img {
+  display: block;
+  border-radius: 50%;
+}
+
+.officer h3,
+.card h3,
+.news-item h3,
+.faq-item h3 {
+  margin-top: 8px;
+}
+
+.when {
+  font-weight: bold;
+  color: #4A5F8C;
+}
+
+/* --- Footer (looks only; you lay out the columns in P4) --- */
+
+.site-footer {
+  background-color: #1E2761;
+  color: #CADCFC;
+  padding: 32px 16px;
+  margin-top: 48px;
+}
+
+.footer-nav {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.footer-col h2 {
+  font-size: 1.1rem;
+  color: #FFFFFF;
+  margin: 0 0 8px;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col a {
+  display: inline-block;
+  padding: 4px 0;
+  color: #CADCFC;
+}
+
+.footer-note {
+  text-align: center;
+  margin: 24px 0 0;
+}
+
+
+/* ==========================================================
+   PART 1: FEEDBACK (where am I, and what can I click?)
+   ========================================================== */
+
+/* F1: You are here */
+
+
+/* F2: Hover and focus */
+
+
+/* F3: Skip link */
+
+
+/* ==========================================================
+   PART 2: STICKY HEADER AND JUMP LINKS
+   ========================================================== */
+
+/* J1: Sticky header */
+
+
+/* J2: Jump links that don't hide under the header */
+
+
+/* ==========================================================
+   PART 3: NAVIGATION PATTERNS
+   ========================================================== */
+
+/* P1: Breadcrumbs */
+
+
+/* P2: Dropdown menu, CSS (the JavaScript is in js/nav.js) */
+
+
+/* P4: Footer navigation */
+
+
+/* ==========================================================
+   STRETCH (only after everything above is done and pushed)
+   ========================================================== */
+
+/* S2: Smooth scrolling (for people who haven't turned off motion) */
+

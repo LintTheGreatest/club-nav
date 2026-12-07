@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Web Design Club: who we are, our officers, and club news.">
+  <title>Home | Web Design Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip link (Part 1: F3) -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header and navigation: the SAME on every page (Part 1: F1, F2; Part 2: J1; Part 3: P2, P3) -->
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="index.html" class="logo">Web Design Club</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">&#9776; Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li class="has-sub">
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More &#9662;</button>
+          <ul class="submenu" id="more-menu">
+            <li><a href="index.html#officers">Officers</a></li>
+            <li><a href="join.html#faq">FAQ</a></li>
+            <li><a href="join.html#contact">Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <h1>Web Design Club</h1>
+      <p class="tagline">We build the web, one box at a time.</p>
+      <p>We meet every Thursday after school in Room 214. Bring a laptop, an idea, or just your curiosity.</p>
+      <div class="hero-actions">
+        <a href="events.html" class="btn btn-primary">See upcoming events</a>
+        <a href="join.html" class="btn btn-secondary">Join the club</a>
+      </div>
+    </section>
+
+    <section id="officers">
+      <h2>Meet the Officers</h2>
+      <div class="officer-grid">
+        <article class="officer">
+          <img src="img/officer-1.svg" alt="Illustrated portrait of Jo Park" width="120" height="120">
+          <h3>Jo Park</h3>
+          <p>President. Runs Thursday meetings and plans guest speakers.</p>
+        </article>
+        <article class="officer">
+          <img src="img/officer-2.svg" alt="Illustrated portrait of Sam Lee" width="120" height="120">
+          <h3>Sam Lee</h3>
+          <p>Vice President. Leads hackathon prep and keeps our GitHub organized.</p>
+        </article>
+        <article class="officer">
+          <img src="img/officer-3.svg" alt="Illustrated portrait of Alex Rivera" width="120" height="120">
+          <h3>Alex Rivera</h3>
+          <p>Treasurer. Manages the snack budget and the club t-shirt order.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>Club News</h2>
+      <article class="news-item">
+        <h3>Spring Hackathon registration is open</h3>
+        <p>Teams of two to four can sign up through March 6. Pick a track: Campus Life, Accessibility, Games, or Open.</p>
+      </article>
+      <article class="news-item">
+        <h3>New club t-shirts</h3>
+        <p>The navy shirts with the box model on the back are here. Pick yours up from Room 214 before Friday.</p>
+      </article>
+      <article class="news-item">
+        <h3>Portfolio night recap</h3>
+        <p>Twelve members showed a page they were proud of. Thank you to the two local designers who gave feedback.</p>
+      </article>
+      <article class="news-item">
+        <h3>We need a website for the PTO bake sale</h3>
+        <p>The PTO asked the club to build a one-page site for the spring bake sale. Talk to Sam if you want to help.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer navigation (Part 3: P4) -->
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <div class="footer-col">
+        <h2>Club</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Get involved</h2>
+        <ul>
+          <li><a href="events.html#workshops">Workshops</a></li>
+          <li><a href="events.html#competitions">Competitions</a></li>
+          <li><a href="join.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Find us</h2>
+        <ul>
+          <li><a href="join.html#contact">Contact the officers</a></li>
+          <li><a href="index.html#officers">Meet the officers</a></li>
+          <li><a href="events.html#socials">Club socials</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="footer-note">Web Design Club meets every Thursday after school in Room 214.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
